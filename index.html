@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מפתח שוודי</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/header.css" />
+    <link rel="stylesheet" href="./styles/root.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/projects.css" />
+    <link rel="stylesheet" href="./styles/contact.css" />
+    <link rel="stylesheet" href="./styles/footer.css" />
+  </head>
+  <body>
+    <header>
+      <div class="right-header">
+        <a href="" class="logo-text">
+          <div class="image-circle">
+            <img src="./2tyaz4z3.png" class="logo-img" />
+          </div>
+          <h1>מפתח שוודי</h1></a
+        >
+      </div>
+
+      <!-- max width header -->
+
+      <div class="middle-header">
+        <ul>
+          <li class="header-icons header-home">
+            <a href="">דף הבית 🏠</a>
+          </li>
+          <li class="header-icons">
+            <a href="./services-page/services.html">שירותים 🛠️</a>
+          </li>
+          <li class="header-icons">
+            <a href="./info-page/info.html">מי אנחנו ❓</a>
+          </li>
+          <li class="header-icons">
+            <a href="./projects-page/projects.html">פרויקטים שלנו 🗄️</a>
+          </li>
+          <li class="header-icons">
+            <a href="./contact-page/contact.html">צור קשר 📞</a>
+          </li>
+
+          <!-- narrow screen header -->
+
+          <li class="no-icon-header header-home">
+            <a href="./index.html">דף הבית</a>
+          </li>
+          <li class="no-icon-header">
+            <a href="./services-page/services.html">שירותים</a>
+          </li>
+          <li class="no-icon-header">
+            <a href="./info-page/info.html">מי אנחנו</a>
+          </li>
+          <li class="no-icon-header">
+            <a href="./projects-page/projects.html">פרויקטים שלנו</a>
+          </li>
+          <li class="no-icon-header">
+            <a href="./contact-page/contact.html">צור קשר</a>
+          </li>
+
+          <!-- ever more narrow screen -->
+
+          <li class="no-home-header">
+            <a href="./services-page/services.html">שירותים</a>
+          </li>
+          <li class="no-home-header">
+            <a href="./info-page/info.html">מי אנחנו</a>
+          </li>
+          <li class="no-home-header">
+            <a href="./projects-page/projects.html">פרויקטים שלנו</a>
+          </li>
+          <li class="no-home-header">
+            <a href="./contact-page/contact.html">צור קשר</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="left-header">
+        <button class="cta-btn">
+          <a href="#contact">נסו עכשיו!</a>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div class="introduction-box">
+        <div class="introduction-img-side">
+          <img src="./לוגו.png" />
+        </div>
+        <div class="introduction-text-side">
+          <h2>מפתח שוודי</h2>
+          <p class="intro-description">
+            עם 20 שנות ניסיון בתכנון, הרכבה וארגון חללי הבית עם מוצרי איקאה!
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <section class="projects-section">
+      <div class="projects-box">
+        <div class="projects-text-box">
+          <h2 class="projects-text">הצצה</h2>
+          <h3 class="projects-text">לפרויקטים שלנו</h3>
+        </div>
+
+        <div class="projects-images-box">
+          <img class="project-img" src="./images/furniture 1.jpeg" alt="" />
+          <img class="project-img" src="./images/furniture 2.jpg" alt="" />
+          <img class="project-img" src="./images/furniture 3.jpg" alt="" />
+          <img class="project-img" src="./images/furniture 4.jpeg" alt="" />
+          <img class="project-img" src="./images/furniture 5.jpeg" alt="" />
+          <img class="project-img" src="./images/furniture 6.jpeg" alt="" />
+          <img class="project-img" src="./images/furniture 7.jpeg" alt="" />
+          <img class="project-img" src="./images/furniture 8.jpeg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <form class="contact-box">
+        <div class="contact-text-box">
+          <h2 class="contact-text wide">צרו קשר</h2>
+          <img src="./images/contact.png" alt="" />
+        </div>
+        <div class="contact-form-box">
+          <div class="contact-text-container">
+            <h2 class="contact-text narrow">צרו קשר</h2>
+          </div>
+
+          <div class="form-section">
+            <label for="name">שם מלא</label>
+            <input type="text" id="name" placeholder="הקלידו שם מלא" required />
+          </div>
+          <div class="form-section">
+            <label for="phone">טלפון</label>
+            <input
+              id="number"
+              type="number"
+              placeholder="הקלידו מספר טלפון"
+              required
+            />
+          </div>
+          <div class="form-section">
+            <label for="email">מייל</label>
+            <input id="email" type="email" placeholder="הקלידו Email" />
+          </div>
+          <div class="form-section">
+            <label for="message">הודעה</label>
+            <textarea
+              id="message"
+              type="message"
+              placeholder="ספרו לנו על חדר החלומות שלכם ואנחנו נגשים לכם אותו!"
+            ></textarea>
+          </div>
+          <div class="send-btn-container">
+            <button class="cta-btn send-btn">שלח</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <div class="logo-footer-container">
+        <a class="logo-container" href="" class="logo-text">
+          <img src="./2tyaz4z3.png" class="logo-img" />
+
+          <h4>מפתח שוודי</h4></a
+        >
+      </div>
+      <div class="social-media-container">
+        <a
+          href="https://api.whatsapp.com/send?phone=9720524715630&text=%D7%A9%D7%9C%D7%95%D7%9D!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%91%D7%A0%D7%95%D7%92%D7%A2%20%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D%20%D7%A9%D7%9C%20%D7%9E%D7%A4%D7%AA%D7%97%20%D7%A9%D7%95%D7%95%D7%93%D7%99"
+          target="_blank"
+          class="socials-logo-link"
+          ><img class="socials-logo" src="./images/whatsapp icon.png" alt=""
+        /></a>
+
+        <a
+          href="https://www.facebook.com/share/16uBDeJTPs/?mibextid=wwXIfr"
+          target="_blank"
+          class="socials-logo-link"
+          ><img class="socials-logo" src="./images/facebook icon.png" alt=""
+        /></a>
+
+        <a
+          href="https://www.instagram.com/swedishkey?igsh=MTNoMmw3em9wd"
+          target="_blank"
+          class="socials-logo-link"
+          ><img class="socials-logo" src="./images/instagram-icon.png" alt=""
+        /></a>
+
+        <a href="" target="_blank" class="socials-logo-link"
+          ><img class="socials-logo" src="./images/gmail logo.png" alt="" />
+        </a>
+
+        <a href="" target="_blank" class="socials-logo-link phone-number-a"
+          ><img class="socials-logo" src="./images/phone icon.webp" alt="" />
+        </a>
+      </div>
+      <div class="legal-footer-container">
+        <p>
+          הצהרת נגישות: האתר פועל בהתאם להוראות תקנות שיוויון זכויות לאנשים עם
+          מוגבלות (התאמות נגישות לשירות), התשע”ג- 2013. באתר מותקן סרגל נגישות
+          הכולל מגוון אפשרויות להתאמה (שינוי גודל הטקסט, ניגודיות ועוד), במטרה
+          להנגיש את התוכן לכלל המשתמשים. אנו ממשיכים לפעול לשיפור הנגישות באתר
+          ככל האפשר. אם נתקלתם בקושי- נשמח שתפנו אלינו. ליצירת קשר בנושא נגישות:
+          Eitangabco@gmail.com
+        </p>
+        <p>
+          מדיניות הפרטיות של האתר: האתר אינו שומר, אוסף או משתף מידע אישי של
+          המשתמשים בו. השימוש באתר נעשה לצרכים תדמיתיים בלבד ואינו כולל טפסים,
+          רישום או איסוף נתונים כלשהו.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

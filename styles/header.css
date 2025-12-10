@@ -1,0 +1,165 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  height: 70px;
+  width: 100%;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: var(--white);
+  position: fixed;
+  top: 0;
+  z-index: 2;
+}
+
+.right-header {
+  justify-content: center;
+  display: flex inline;
+}
+
+.right-header h1 {
+  color: var(--primary-color);
+  font-weight: 700;
+  display: inline;
+  margin-right: 10px;
+}
+
+.logo-img {
+  width: 40px;
+  border-radius: 10px;
+  margin-left: 10px;
+}
+
+.logo-text {
+  width: auto;
+  white-space: nowrap;
+  height: auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.middle-header {
+  justify-content: center;
+  margin-left: 30px;
+}
+
+.middle-header ul {
+  display: flex;
+  gap: 30px;
+}
+
+.middle-header ul li a {
+  border: none;
+  padding: 7px 12px 10px 8px;
+  border-radius: 12px;
+  background-color: var(--primary-color);
+  color: var(--white);
+  font-weight: 550;
+  transition: all 0.3s ease-in;
+}
+
+.middle-header ul li a:hover {
+  color: var(--secondary-color);
+}
+
+.middle-header ul .header-home a {
+  color: var(--secondary-color);
+}
+
+.cta-btn {
+  padding: 10px;
+  border-radius: 12px;
+  background-color: var(--secondary-color);
+  cursor: pointer;
+  transition: background-color 0.3s ease-in;
+}
+
+.cta-btn a {
+  color: black;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cta-btn:hover {
+  background-color: yellow;
+}
+
+main {
+  background-color: var(--primary-color);
+  height: 100%;
+}
+
+.no-icon-header {
+  padding: 7px 12px 10px 8px;
+  display: none;
+  white-space: nowrap;
+}
+
+.no-home-header {
+  padding: 7px 12px 10px 8px;
+  display: none;
+  white-space: nowrap;
+}
+
+/* media querry */
+
+@media (max-width: 855px) {
+  .right-header {
+    margin-left: 10px;
+  }
+
+  .header-icons {
+    display: none;
+  }
+
+  .no-icon-header {
+    display: none;
+  }
+
+  .no-home-header {
+    display: none;
+  }
+}
+
+@media (min-width: 855px) and (max-width: 959px) {
+  /* .right-header {
+    margin-left: 10px;
+  } */
+
+  .header-icons {
+    display: none;
+  }
+
+  .no-icon-header {
+    display: none;
+  }
+
+  .no-home-header {
+    display: inline-block;
+  }
+
+  .middle-header ul {
+    gap: 10px;
+  }
+}
+
+@media (min-width: 960px) and (max-width: 1078px) {
+  .right-header {
+    margin-left: 10px;
+  }
+
+  .middle-header ul {
+    gap: 10px;
+  }
+
+  .header-icons {
+    display: none;
+  }
+
+  .no-icon-header {
+    display: inline-block;
+  }
+}
